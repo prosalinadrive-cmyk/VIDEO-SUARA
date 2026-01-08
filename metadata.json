@@ -1,0 +1,8 @@
+{
+  "name": "Cinematic Soundscape AI",
+  "description": "An AI-powered tool that analyzes your videos and generates matching ambient soundscapes and narrative voiceovers using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
